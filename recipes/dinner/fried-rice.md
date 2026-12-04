@@ -6,7 +6,7 @@
 **Servings:** 4  
 **Difficulty:** Medium  
 
-A delicious one-pot rice dish cooked in a rich tomato and pepper sauce, infused with spices and served with tender, flavourful chicken.
+A delicious one pot rice dish cooked in a rich tomato and pepper sauce, infused with spices and served with tender, flavourful chicken.
 
 ---
 
