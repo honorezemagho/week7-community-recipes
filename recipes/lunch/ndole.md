@@ -16,7 +16,7 @@
 - 250 g groundnuts (peanuts)
 - 300 g beef
 - 200 g smoked fish
-- 2 medium onions
+- 23 medium onions
 - 3 cloves of garlic
 - 2 tablespoons vegetable oil
 - 1 seasoning cube (optional)
